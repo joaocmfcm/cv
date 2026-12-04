@@ -19,9 +19,9 @@
   },
   {
     "date": "2025-12-03",
-    "count": 2,
-    "kcal": 569,
-    "duration": 125
+    "count": 0,
+    "kcal": 0,
+    "duration": 0
   },
   {
     "date": "2025-12-04",
@@ -2209,6 +2209,12 @@
   },
   {
     "date": "2026-12-03",
+    "count": 1,
+    "kcal": 0,
+    "duration": 55
+  },
+  {
+    "date": "2026-12-04",
     "count": 0,
     "kcal": 0,
     "duration": 0
