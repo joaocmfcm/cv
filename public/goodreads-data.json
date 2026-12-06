@@ -27,16 +27,16 @@
       "link": "https://www.goodreads.com/review/show/7869970163",
       "author": "João Tordo",
       "id": "7869970163"
-    },
+    }
+  ],
+  "readBooks": [
     {
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1555849298l/40745377._SX98_.jpg",
       "title": "Hunting Evil",
       "link": "https://www.goodreads.com/review/show/7722849397",
       "author": "Chris Carter",
       "id": "7722849397"
-    }
-  ],
-  "readBooks": [
+    },
     {
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1680687321l/125116554._SX98_.jpg",
       "title": "Same as Ever: A Guide to What Never Changes",
@@ -99,13 +99,6 @@
       "link": "https://www.goodreads.com/review/show/7122264585",
       "author": "Lisa Jewell",
       "id": "7122264585"
-    },
-    {
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1713873028l/210983995._SX98_.jpg",
-      "title": "Nunca Mintas",
-      "link": "https://www.goodreads.com/review/show/7118025677",
-      "author": "Freida McFadden",
-      "id": "7118025677"
     }
   ]
 }
