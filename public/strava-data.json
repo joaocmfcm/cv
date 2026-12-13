@@ -1,47 +1,5 @@
 [
   {
-    "date": "2025-12-07",
-    "count": 0,
-    "kcal": 0,
-    "duration": 0
-  },
-  {
-    "date": "2025-12-08",
-    "count": 0,
-    "kcal": 0,
-    "duration": 0
-  },
-  {
-    "date": "2025-12-09",
-    "count": 0,
-    "kcal": 0,
-    "duration": 0
-  },
-  {
-    "date": "2025-12-10",
-    "count": 0,
-    "kcal": 0,
-    "duration": 0
-  },
-  {
-    "date": "2025-12-11",
-    "count": 0,
-    "kcal": 0,
-    "duration": 0
-  },
-  {
-    "date": "2025-12-12",
-    "count": 0,
-    "kcal": 0,
-    "duration": 0
-  },
-  {
-    "date": "2025-12-13",
-    "count": 2,
-    "kcal": 1046,
-    "duration": 105
-  },
-  {
     "date": "2025-12-14",
     "count": 0,
     "kcal": 0,
@@ -2221,8 +2179,14 @@
   },
   {
     "date": "2026-12-12",
-    "count": 1,
+    "count": 2,
+    "kcal": 1046,
+    "duration": 57
+  },
+  {
+    "date": "2026-12-13",
+    "count": 0,
     "kcal": 0,
-    "duration": 11
+    "duration": 0
   }
 ]
