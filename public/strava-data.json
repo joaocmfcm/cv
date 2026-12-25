@@ -2209,6 +2209,12 @@
   },
   {
     "date": "2026-12-24",
+    "count": 1,
+    "kcal": 0,
+    "duration": 60
+  },
+  {
+    "date": "2026-12-25",
     "count": 0,
     "kcal": 0,
     "duration": 0
